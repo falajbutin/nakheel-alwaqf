@@ -1,6 +1,6 @@
 // نخيل الوقف - Service Worker: keeps the app working offline after the first visit.
 // The cache name changes with every new build, so each deployment replaces the old copy.
-const CACHE = 'nakheel-alwaqf-9f8ca7780e';
+const CACHE = 'nakheel-alwaqf-13478516d8';
 const ASSETS = [
   './',
   './index.html',
